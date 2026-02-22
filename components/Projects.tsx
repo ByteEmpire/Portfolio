@@ -100,6 +100,7 @@ const projects: Project[] = [
     ],
     links: {
       github: "https://github.com/ByteEmpire/GlucoCheck-Pro",
+      demo: "https://glucocheck.streamlit.app/",
     },
   },
 ];
